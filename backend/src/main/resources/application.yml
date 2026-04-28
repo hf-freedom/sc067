@@ -1,0 +1,13 @@
+server:
+  port: 8004
+
+spring:
+  application:
+    name: event-management-system
+  main:
+    allow-circular-references: true
+
+logging:
+  level:
+    com.enterprise: DEBUG
+    org.springframework: INFO
